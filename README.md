@@ -118,6 +118,14 @@ before loading.
 See the [tuning](docs/tuning.md), [benchmarking](docs/benchmarking.md) and
 [persistence](docs/persistence.md) guides.
 
+## Tutorials
+
+The [six guided Saber notebooks](tutorials/README.md) use a bundled
+antibacterial peptide dataset to cover dataset and partition contracts,
+leakage-safe cross-validation, BioSieve-aware evaluation, tuning, benchmarking,
+and final model persistence. The guide includes installation, resource profiles,
+and the Notebook 05 to 06 execution dependency.
+
 ## Command line
 
 ```bash

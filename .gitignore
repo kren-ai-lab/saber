@@ -24,3 +24,9 @@ __marimo__/
 # Editors
 .idea/
 .vscode/
+
+# Generated tutorial state
+tutorials/outputs/
+tutorials/.cache/
+tutorials/.ipynb_checkpoints/
+tutorials/**/.ipynb_checkpoints/
