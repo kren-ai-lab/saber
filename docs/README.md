@@ -11,6 +11,7 @@ Start with the [quickstart](../README.md) to install Saber and validate a model.
 | Save a model and predict with it later | [Persistence](persistence.md) |
 | Describe a workflow in YAML or JSON | [Configuration](configuration.md) |
 | Run Saber from the terminal | [CLI reference](cli.md) |
+| Follow the guided ABP learning path | [Tutorial notebooks](../tutorials/README.md) |
 | Explore complete workflows and plots | [Example notebooks](../examples/README.md) |
 | Set up a checkout, change code and run checks | [Development guide](../DEVELOPMENT.md) |
 
