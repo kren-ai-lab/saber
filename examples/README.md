@@ -1,6 +1,6 @@
 # Saber examples
 
-These marimo notebooks run complete `saber` workflows end to end. Each one
+These marimo notebooks run complete `saber` workflows. Each one
 builds a dataset, runs a public `saber` workflow, and reports and plots the
 results with external libraries, since `saber` itself has no plotting code.
 
