@@ -168,8 +168,30 @@ uv sync --all-extras --group examples
 uv run marimo edit examples/01_binary_classification.py
 ```
 
-## Citing and license
+## Citation
 
-If you use Saber in published work, please cite it with
-[`CITATION.cff`](https://github.com/kren-ai-lab/saber/blob/main/CITATION.cff)
-or GitHub's "Cite this repository" button. Saber is released under the [MIT license](https://github.com/kren-ai-lab/saber/blob/main/LICENSE).
+If you use Saber in your research, please cite:
+
+> Álvarez Saravia, D.; Medina-Ortiz, D.
+> *Saber: Reproducible Classical Supervised Machine Learning for Prepared Numerical Representations*.
+> Version 0.2.0, 2026. Zenodo.
+> https://doi.org/10.5281/zenodo.23165089
+
+```bibtex
+@software{saber2026,
+  author    = {Álvarez Saravia, Diego and Medina-Ortiz, David},
+  title     = {{Saber}: Reproducible Classical Supervised Machine Learning for Prepared Numerical Representations},
+  year      = {2026},
+  version   = {0.2.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.23165089},
+  url       = {https://doi.org/10.5281/zenodo.23165089}
+}
+```
+
+The DOI above always points to the latest version. To cite a specific release, use its version DOI from the [Zenodo record](https://doi.org/10.5281/zenodo.23165089).
+Machine-readable metadata lives in [CITATION.cff](https://github.com/kren-ai-lab/saber/blob/main/CITATION.cff).
+
+## License
+
+**MIT**. See [LICENSE](https://github.com/kren-ai-lab/saber/blob/main/LICENSE).
