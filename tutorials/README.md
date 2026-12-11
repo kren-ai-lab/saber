@@ -15,6 +15,9 @@ The [configuration guide](../docs/configuration.md) documents `validate_config()
 
 ## Install
 
+From a Saber clone, `uv sync --all-extras --group tutorials` installs everything the notebooks need, and `uv run pytest --nbmake tutorials/` executes them all (CI does exactly this).
+The manual setup below is the alternative.
+
 Python **3.12** is recommended and was used for Linux validation with Saber 0.2.0, BioSieve 0.2.0, Roxy 0.4.0 and Sylphy 1.2.2. Saber and Sylphy 1.2.2 support Python 3.11–3.14. From a fresh Saber clone, create an environment and install the local checkout:
 
 ```bash
