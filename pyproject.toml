@@ -91,6 +91,18 @@ examples = [
     "marimo>=0.24",
     "matplotlib>=3.8",
 ]
+tutorials = [
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "pandas>=2.2.2",
+    "pyarrow>=25.0.1",
+    "ipykernel>=6.29",
+    "nbmake>=1.5",
+    "roxylib>=0.4,<0.5",
+    "sylphy>=1.2.2",
+    "torch",
+    "transformers",
+]
 
 [tool.hatch.version]
 path = "saber/_version.py"
